@@ -1,0 +1,8 @@
+@font-face {
+  font-family: goudsanl;
+  src: url("./assets/fonts/goudsanl/GOUDSANL.TTF");
+}
+
+.goudsanl {
+  font-family: goudsanl;
+}

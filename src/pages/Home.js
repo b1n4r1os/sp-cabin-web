@@ -14,7 +14,8 @@ import schedule from "../assets/imgs/customIcons/date_time_icon.png";
 import location from "../assets/imgs/customIcons/location_icon.png";
 
 // Paralax Effect to show all info
-// Maybe, horizontal carroussel
+// Topbar FIXED
+// GRID for components
 const Home = () => {
   const mainInfoData = [
     {
@@ -42,15 +43,13 @@ const Home = () => {
 
   return (
     <Box
+      flexGrow={1}
       sx={{
         width: "100%",
-        height: "100vh",
-        backgroundImage: `url(${background1})`,
-        backgroundRepeat: "no-repeat",
-        backgroundSize: "cover",
         display: "flex",
         flexDirection: "column",
         alignItems: "center",
+        // backgroundColor: "rgba(255,255,255,0.4)",
       }}
     >
       <Topbar />

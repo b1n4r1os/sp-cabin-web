@@ -1,5 +1,7 @@
 // ***** Text Section ***** //
-export const clickToEnterPT = "Clique para entrar";
+export const clickTextPt = "CLIQUE";
+export const clickToTextPt = "PARA";
+export const clickToEnterTextPt = "ENTRAR";
 export const firstDayText = "segunda, 16 de fevereiro";
 export const secondDayText = "terça, 17 de fevereiro";
 export const streetInfoText = "Rua Franz Fannon";
